@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cyber</title>
+    <link rel="stylesheet" href="home.css" />
+
+   
+    <!-- Font Awesome -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <h2>cyber</h2>
+      </div>
+
+        <div class="search">
+           <input
+            type="text"
+            id="carSearch"
+            placeholder="Search ..."
+          />
+        </div>
+
+      <nav>
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="blog.html">Blog</a>
+      </nav>
+
+      <div class="icond">
+        <i class="fa-regular fa-heart"></i>
+       <button class="headerBtn">
+        🛒 Cart
+        <span class="cartCount">0</span>
+    </button>
+        <i class="fa-regular fa-user"></i>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="left">
+        <p>Pro.Beyond.</p>
+
+        <h1>iPhone 14 <span>Pro</span></h1>
+
+        <p class="text">
+          Created to change everything for the better. For everyone.
+        </p>
+
+        <button>Shop Now</button>
+      </div>
+
+      <div class="right">
+        <img src="assets/img1.png" />
+      </div>
+    </section>
+
+    <section class="cards">
+      <div class="left-side">
+        <div class="ps5">
+          <div class="img">
+            <img src="assets/img2.png" />
+          </div>
+
+          <div class="text">
+            <h2>Playstation 5</h2>
+            <p>
+              Incredibly powerful CPUs, GPUs, and an SSD with integrated I/O
+              will redefine your PlayStation experience.
+            </p>
+          </div>
+        </div>
+
+        <div class="bottom">
+          <div class="airpods">
+            <img src="assets/img3.png" />
+
+            <div class="text2">
+              <h3>Apple AirPods Max</h3>
+              <p>Computational audio. Listen, it's powerful</p>
+            </div>
+          </div>
+
+          <div class="vision">
+            <img src="assets/img4.png" />
+
+            <div class="text2">
+              <h3>Apple Vision Pro</h3>
+              <p>An immersive way to experience entertainment</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="macbook">
+        <div class="info">
+        <div class="text3">
+              <h1>Macbook <span>Air</span></h1>
+
+          <p>
+            The new 15‑inch MacBook Air makes room for more of what you love
+            with a spacious Liquid Retina display.
+          </p>
+        </div>
+
+          <button>Shop Now</button>
+        </div>
+
+        <img src="assets/img5.png" />
+      </div>
+    </section>
+    <section class="container">
+
+    <div class="category">
+
+        <h2>Browse By Category</h2>
+
+        <div class="category-box">
+
+            <div class="box">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <p>Phones</p>
+            </div>
+
+            <div class="box">
+                <i class="fa-regular fa-clock"></i>
+                <p>Smart Watches</p>
+            </div>
+
+            <div class="box">
+                <i class="fa-solid fa-camera"></i>
+                <p>Cameras</p>
+            </div>
+
+            <div class="box">
+                <i class="fa-solid fa-headphones"></i>
+                <p>Headphones</p>
+            </div>
+
+            <div class="box">
+                <i class="fa-solid fa-desktop"></i>
+                <p>Computers</p>
+            </div>
+
+            <div class="box">
+                <i class="fa-solid fa-gamepad"></i>
+                <p>Gaming</p>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="menu">
+
+        <span class="active">New Arrival</span>
+        <span>Bestseller</span>
+        <span>Featured Products</span>
+
+    </div>
+
+    <div class="products">
+
+        <!-- Card 1 -->
+
+        <div class="card">
+
+            <i class="fa-regular fa-heart heart"></i>
+
+            <img id="img1" src="assets/ipimg1.png" alt="">
+
+            <h4 id="title1" class="telephone-name">Apple iPhone 14 Pro Max</h4>
+
+            <p>128GB Deep Purple</p>
+
+            <h2 id="price1">$900</h2>
+
+            <button  id="addBtn" onclick="addToCart('img1', 'title1', 'price1')">Buy Now</button>
+
+        </div>
+
+        <!-- Card 2 -->
+
+        <div class="card">
+
+            <i class="fa-regular fa-heart heart"></i>
+
+            <img id="img2" src="assets/ipimg2.png" alt="">
+
+            <h4 id="title2" class="telephone-name">Blackmagic Pocket Camera</h4>
+
+            <p>Camera 6K</p>
+
+            <h2 id="price2" >$2535</h2>
+
+            <button  id="addBtn" onclick="addToCart('img2', 'title2', 'price2')">Buy Now</button>
+
+        </div>
+
+        <!-- Card 3 -->
+
+        <div class="card">
+
+            <i class="fa-regular fa-heart heart"></i>
+
+            <img id="img3" src="assets/ipimg3.png" alt="">
+
+            <h4 id="title3" class="telephone-name">Apple Watch Series 9</h4>
+
+            <p>GPS 41mm</p>
+
+            <h2 id="price3">$399</h2>
+
+            <button  id="addBtn" onclick="addToCart('img3', 'title3', 'price3')">Buy Now</button>
+
+        </div>
+
+        <!-- Card 4 -->
+
+        <div class="card">
+
+            <i class="fa-regular fa-heart heart"></i>
+
+            <img id="img4" src="assets/ipimg4.png" alt="">
+
+            <h4 id="title4" class="telephone-name">AirPods Max Silver</h4>
+
+            <p>Starlight</p>
+
+            <h2 id="price4">$549</h2>
+
+            <button  id="addBtn" onclick="addToCart('img4', 'title4', 'price4')">Buy Now</button>
+
+        </div>
+        </div>
+
+<div class="products2">
+    
+        <!-- Card 5 -->
+
+        <div class="card">
+
+            <i class="fa-regular fa-heart heart"></i>
+
+            <img id="img5" src="assets/ipimg5.png" alt="">
+
+            <h4 id="title5" class="telephone-name">Galaxy Watch 6</h4>
+
+            <p>Classic</p>
+
+            <h2 id="price5">$369</h2>
+
+            <button  id="addBtn" onclick="addToCart('img5', 'title5', 'price5')">Buy Now</button>
+
+        </div>
+
+        <!-- Card 6 -->
+
+        <div class="card">
+
+            <i class="fa-solid fa-heart like"></i>
+
+            <img id="img6" src="assets/ipimg6.png" alt="">
+
+            <h4 id="title6" class="telephone-name">Galaxy Z Fold5</h4>
+
+            <p>256GB</p>
+
+            <h2 id="price6">$1799</h2>
+
+            <button  id="addBtn" onclick="addToCart('img6', 'title6', 'price6')">Buy Now</button>
+
+        </div>
+
+        <!-- Card 7 -->
+
+        <div class="card">
+
+            <i class="fa-regular fa-heart heart"></i>
+
+            <img id="img7" src="assets/ipimg7.png" alt="">
+
+            <h4 id="title7" class="telephone-name">Galaxy Buds FE</h4>
+
+            <p>Graphite</p>
+
+            <h2 id="price7">$99.99</h2>
+
+            <button  id="addBtn" onclick="addToCart('img7', 'title7', 'price7')">Buy Now</button>
+
+        </div>
+
+        <!-- Card 8 -->
+
+        <div class="card">
+
+            <i class="fa-regular fa-heart heart"></i>
+
+            <img id="img8" src="assets/ipimg8.png" alt="">
+
+            <h4 id="title8" class="telephone-name">Apple iPad 10.2</h4>
+
+            <p>64GB Wi-Fi</p>
+
+            <h2 id="price8">$398</h2>
+
+            <button  id="addBtn" onclick="addToCart('img8', 'title8', 'price8')">Buy Now</button>
+
+        </div>
+</div>
+
+    
+
+</section>
+
+<section class="popular">
+
+    <div class="galaxy">
+
+        <div class="galaxy1">
+            <img src="assets/imimg.png" alt="">
+            <h2>Popular Products</h2>
+            <p>iPad combines a magnificent 10.2-inch</p>
+            <p>Retina display, incredible performance,</p>
+            <p>multitasking and ease of use.</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="galaxy2">
+            <img src="assets/imimg2.png" alt="">
+            <h2>Ipad Pro</h2>
+            <p>iPad combines a magnificent 10.2-inch</p>
+            <p>Retina display, incredible performance,</p>
+            <p>multitasking and ease of use.</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="galaxy3">
+            <img src="assets/imimg3.png" alt="">
+            <h2>Samsung Galaxy</h2>
+            <p>iPad combines a magnificent 10.2-inch</p>
+            <p>Retina display, incredible performance,</p>
+            <p>multitasking and ease of use.</p>
+            <button>Shop Now</button>
+        </div>
+
+        <div class="galaxy4">
+            <img src="assets/imimg4.png" alt="">
+            <h2>Macbook Pro</h2>
+            <p>iPad combines a magnificent 10.2-inch</p>
+            <p>Retina display, incredible performance,</p>
+            <p>multitasking and ease of use.</p>
+            <button>Shop Now</button>
+        </div>
+
+    </div>
+
+</section>
+
+<div class="products">
+
+         <!-- Card 1 -->
+
+        <div class="card">
+
+            <i class="fa-regular fa-heart heart"></i>
+
+            <img id="img9" src="assets/ipimgg1.png" alt="">
+
+            <h4 id="title9" class="telephone-name">Apple iPhone 14 Pro Max</h4>
+
+            <p>128GB Deep Purple</p>
+
+            <h2 id="price9">$900</h2>
+
+            <button  id="addBtn" onclick="addToCart('img9', 'title9', 'price9')">Buy Now</button>
+
+        </div>
+
+        <!-- Card 2 -->
+
+        <div class="card">
+
+            <i class="fa-regular fa-heart heart"></i>
+
+            <img id="img10" src="assets/ipimg4.png" alt="">
+
+            <h4 id="title10" class="telephone-name">Blackmagic Pocket Camera</h4>
+
+            <p>Camera 6K</p>
+
+            <h2 id="price10" >$2535</h2>
+
+            <button  id="addBtn" onclick="addToCart('img10', 'title10', 'price10')">Buy Now</button>
+
+        </div>
+
+        <!-- Card 3 -->
+
+        <div class="card">
+
+            <i class="fa-regular fa-heart heart"></i>
+
+            <img id="img11" src="assets/ipimg3.png" alt="">
+
+            <h4 id="title11" class="telephone-name">Apple Watch Series 9</h4>
+
+            <p>GPS 41mm</p>
+
+            <h2 id="price11">$399</h2>
+
+            <button  id="addBtn" onclick="addToCart('img11', 'title11', 'price11')">Buy Now</button>
+
+        </div>
+
+        <!-- Card 4 -->
+
+        <div class="card">
+
+            <i class="fa-regular fa-heart heart"></i>
+
+            <img id="img12" src="assets/ipimg2.png" alt="">
+
+            <h4 id="title12" class="telephone-name">AirPods Max Silver</h4>
+
+            <p>Starlight</p>
+
+            <h2 id="price12">$549</h2>
+
+            <button  id="addBtn" onclick="addToCart('img12', 'title12', 'price12')">Buy Now</button>
+
+        </div>
+        </div>
+
+<div class="products2">
+        </div>
+        <div class="bigimgg1">
+            <img src="assets/bigimg.png" alt="">
+        </div>
+        <footer class="footer">
+    <div class="footer1">
+        <h2>cyber</h2>
+
+        <p>
+            We are a residential interior design firm located in Portland.
+            Our boutique-studio offers more than
+        </p>
+
+        <div class="icons">
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-tiktok"></i>
+            <i class="fa-brands fa-instagram"></i>
+        </div>
+    </div>
+
+    <div class="footer2">
+        <h3>Services</h3>
+
+        <a href="#">Bonus program</a>
+        <a href="#">Gift cards</a>
+        <a href="#">Credit and payment</a>
+        <a href="#">Service contracts</a>
+        <a href="#">Non-cash account</a>
+        <a href="#">Payment</a>
+    </div>
+
+    <div class="footer3">
+        <h3>Assistance to the buyer</h3>
+
+        <a href="#">Find an order</a>
+        <a href="#">Terms of delivery</a>
+        <a href="#">Exchange and return of goods</a>
+        <a href="#">Guarantee</a>
+        <a href="#">Frequently asked questions</a>
+        <a href="#">Terms of use of the site</a>
+    </div>
+</footer>
+ <section id="cart" class="cart">
+    <header class="cartHeader">
+        <h2>Shopping Cart</h2>
+        <button id="closeBtn">X</button>
+    </header>
+
+    <div class="cartItems">
+        <!-- js -->
+    </div>
+
+    <h3>Total Items: <span id="totalItems">0</span></h3>
+    <h3>Total Price: <span id="totalPrice">0</span></h3>
+
+    <button id="clearCart">Clear</button>
+   </section>
+
+        <script src="app.js"></script>
+  </body>
+</html>

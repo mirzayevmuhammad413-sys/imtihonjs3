@@ -1,0 +1,397 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>cyber2</title>
+    <link rel="stylesheet" href="about.css" />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="logo">
+        <h2>cyber</h2>
+      </div>
+
+      <div class="search">
+        <input type="text" id="carSearch" placeholder="Search ..." />
+      </div>
+
+      <nav>
+        <a href="home.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="blog.html">Blog</a>
+      </nav>
+
+      <div class="icond">
+        <i class="fa-regular fa-heart"></i>
+        <button class="headerBtn">
+        🛒 Cart
+        <span class="cartCount">0</span>
+    </button>
+        <i class="fa-regular fa-user"></i>
+      </div>
+    </header>
+
+    <section class="catalog">
+      <div class="container">
+        <!-- Sidebar -->
+
+        <aside class="sidebar">
+          <div class="breadcrumb">
+            <a href="#">Home</a>
+            <span>></span>
+            <a href="#">Catalog</a>
+            <span>></span>
+            <p>Smartphones</p>
+          </div>
+
+          <h2>Brand</h2>
+
+          <div class="search-box">
+            <input type="text" placeholder="Search" />
+          </div>
+
+          <div class="brand-list">
+            <label>
+              <input type="checkbox" />
+              Apple
+              <span>(110)</span>
+            </label>
+
+            <label>
+              <input type="checkbox" />
+              Samsung
+              <span>(125)</span>
+            </label>
+
+            <label>
+              <input type="checkbox" />
+              Xiaomi
+              <span>(68)</span>
+            </label>
+
+            <label>
+              <input type="checkbox" />
+              Poco
+              <span>(44)</span>
+            </label>
+
+            <label>
+              <input type="checkbox" />
+              OPPO
+              <span>(36)</span>
+            </label>
+
+            <label>
+              <input type="checkbox" />
+              Honor
+              <span>(10)</span>
+            </label>
+
+            <label>
+              <input type="checkbox" />
+              Motorola
+              <span>(34)</span>
+            </label>
+
+            <label>
+              <input type="checkbox" />
+              Nokia
+              <span>(22)</span>
+            </label>
+
+            <label>
+              <input type="checkbox" />
+              Realme
+              <span>(35)</span>
+            </label>
+          </div>
+
+          <hr />
+
+          <div class="filter-title">
+            <h2>Battery capacity</h2>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+
+          <hr />
+
+          <div class="filter-title">
+            <h2>Screen type</h2>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+
+          <hr />
+
+          <div class="filter-title">
+            <h2>Screen diagonal</h2>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+
+          <hr />
+
+          <div class="filter-title">
+            <h2>Protection class</h2>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+
+          <hr />
+
+          <div class="filter-title">
+            <h2>Built-in memory</h2>
+            <i class="fa-solid fa-chevron-down"></i>
+          </div>
+        </aside>
+
+        <!-- Products -->
+
+        <div class="products">
+          <div class="top-bar">
+            <h3>Selected Products: 85</h3>
+
+            <select>
+              <option>By rating</option>
+            </select>
+          </div>
+
+          <div class="cards">
+            <!-- Card 1 -->
+
+            <div class="card">
+              <i class="fa-regular fa-heart heart"></i>
+
+              <img id="img1"  src="assets/ipimgg1.png" alt="" />
+
+              <h4 id="title1" class="telephone-name">
+                Apple iPhone 14 Pro 512GB Gold (MQ233)
+              </h4>
+
+              <h3 id="price1">
+                $1437
+              </h3>
+
+              <button id="addBtn" onclick="addToCart('img1', 'title1', 'price1')">Buy Now</button>
+            </div>
+
+            <!-- Card 2 -->
+
+            <div class="card">
+              <i class="fa-regular fa-heart heart"></i>
+
+              <img id="img2" src="assets/ipimgg2.png" alt="" />
+
+              <h4 id="title2" class="telephone-name">
+                Apple iPhone 11 128GB White (MQ233)
+              </h4>
+
+              <h3 id="price2"
+              >$510</h3>
+
+              <button id="addBtn" onclick="addToCart('img2', 'title2', 'price2')">Buy Now</button>
+            </div>
+
+            <!-- Card 3 -->
+
+            <div class="card">
+              <i class="fa-regular fa-heart heart"></i>
+
+              <img id="img3" src="assets/ipimgg2.png" alt="" />
+
+              <h4 id="title3" class="telephone-name">
+                Apple iPhone 11 128GB White (MQ233)
+              </h4>
+
+              <h3 id="price3"
+              >$550</h3>
+
+              <button id="addBtn" onclick="addToCart('img3', 'title3', 'price3')">Buy Now</button>
+            </div>
+            <!-- Card 4 -->
+
+            <div class="card">
+              <i class="fa-regular fa-heart heart"></i>
+
+              <img id="img4" src="assets/ipimgg3.png" alt="" />
+
+              <h4 id="title4" class="telephone-name">
+                Apple iPhone 14 Pro 1TB Gold (MQ2V3)
+              </h4>
+
+              <h3 id="price4"
+              >$1499</h3>
+
+              <button id="addBtn" onclick="addToCart('img4', 'title4', 'price4')">Buy Now</button>
+            </div>
+
+            <!-- Card 5 -->
+
+            <div class="card">
+              <i class="fa-regular fa-heart heart"></i>
+
+              <img id="img5" src="assets/ipimgg1.png" alt="" />
+
+              <h4 id="title5" class="telephone-name">
+                Apple iPhone 14 Pro 1TB Gold (MQ2V3)
+              </h4>
+
+              <h3 id="price5"
+              >$999</h3>
+
+              <button id="addBtn" onclick="addToCart('img5', 'title5', 'price5')">Buy Now</button>
+            </div>
+
+            <!-- Card 6 -->
+
+            <div class="card">
+              <i class="fa-regular fa-heart heart"></i>
+
+              <img id="img6" src="assets/ipimgg4.png" alt="" />
+
+              <h4 id="title6" class="telephone-name">
+                Apple iPhone 14 Pro 1TB Gold (MQ2V3)
+              </h4>
+
+              <h3 id="price6"
+              >$899</h3>
+
+              <button id="addBtn" onclick="addToCart('img6', 'title6', 'price6')">Buy Now</button>
+            </div>
+
+            <!-- Card 7 -->
+
+            <div class="card">
+              <i class="fa-regular fa-heart heart"></i>
+
+              <img id="img7" src="assets/ipimgg5.png" alt="" />
+
+              <h4 id="title7" class="telephone-name">
+                Apple iPhone 13 mini 128GB Pink (MLK23)
+              </h4>
+
+              <h3 id="price7"
+              >$799</h3>
+
+              <button id="addBtn" onclick="addToCart('img7', 'title7', 'price7')">Buy Now</button>
+            </div>
+
+            <!-- Card 8 -->
+
+            <div class="card">
+              <i class="fa-regular fa-heart heart"></i>
+
+              <img id="img8" src="assets/ipimgg4.png" alt="" />
+
+              <h4 id="title8" class="telephone-name">
+                Apple iPhone 14 Pro 256GB Space Black (MQ0T3)
+              </h4>
+
+              <h3 id="price8"
+              >$699</h3>
+
+              <button id="addBtn" onclick="addToCart('img8', 'title8', 'price8')">Buy Now</button>
+            </div>
+
+            <!-- Card 9 -->
+
+            <div class="card">
+              <i class="fa-regular fa-heart heart"></i>
+
+              <img id="img9" src="assets/ipimgg3.png" alt="" />
+
+              <h4 id="title9" class="telephone-name">
+                Apple iPhone 14 Pro 256GB Space Black (MQ0T3)
+              </h4>
+
+              <h3 id="price9"
+              >$650</h3>
+
+              <button id="addBtn" onclick="addToCart('img9', 'title9', 'price9')">Buy Now</button>
+            </div>
+          </div>
+
+          <!-- Pagination -->
+
+          <div class="pagination">
+            <button><i class="fa-solid fa-chevron-left"></i></button>
+
+            <button class="active">1</button>
+
+            <button>2</button>
+
+            <button>3</button>
+
+            <span>...</span>
+
+            <button>12</button>
+
+            <button><i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="footer1">
+        <h2>cyber</h2>
+
+        <p>
+          We are a residential interior design firm located in Portland. Our
+          boutique-studio offers more than
+        </p>
+
+        <div class="icons">
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-facebook-f"></i>
+          <i class="fa-brands fa-tiktok"></i>
+          <i class="fa-brands fa-instagram"></i>
+        </div>
+      </div>
+
+      <div class="footer2">
+        <h3>Services</h3>
+
+        <a href="#">Bonus program</a>
+        <a href="#">Gift cards</a>
+        <a href="#">Credit and payment</a>
+        <a href="#">Service contracts</a>
+        <a href="#">Non-cash account</a>
+        <a href="#">Payment</a>
+      </div>
+
+      <div class="footer3">
+        <h3>Assistance to the buyer</h3>
+
+        <a href="#">Find an order</a>
+        <a href="#">Terms of delivery</a>
+        <a href="#">Exchange and return of goods</a>
+        <a href="#">Guarantee</a>
+        <a href="#">Frequently asked questions</a>
+        <a href="#">Terms of use of the site</a>
+      </div>
+    </footer>
+<!-- 3.Cart -->
+
+   <section id="cart" class="cart">
+    <header class="cartHeader">
+        <h2>Shopping Cart</h2>
+        <button id="closeBtn">X</button>
+    </header>
+
+    <div class="cartItems">
+        <!-- js -->
+    </div>
+
+    <h3>Total Items: <span id="totalItems">0</span></h3>
+    <h3>Total Price: <span id="totalPrice">0</span></h3>
+
+    <button id="clearCart">Clear</button>
+   </section>
+    <script src="app.js"></script>
+  </body>
+</html>
